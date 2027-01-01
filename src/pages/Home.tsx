@@ -1,7 +1,5 @@
-import { onSignOut } from "../firebase/auth";
-
 const Home = () => {
-  return <button onClick={() => onSignOut()}>SAIR</button>;
+  return <main></main>;
 };
 
 export default Home;

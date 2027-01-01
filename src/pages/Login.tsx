@@ -110,7 +110,11 @@ const Login = () => {
               {errorMessage && (
                 <div className="px-4 py-2 mt-6 text-xs bg-red text-white rounded-md flex justify-between items-start">
                   <p>{errorMessage}</p>
-                  <IoCloseSharp size={26} onClick={() => setErrorMessage("")} />
+                  <IoCloseSharp
+                    size={26}
+                    className="cursor-pointer"
+                    onClick={() => setErrorMessage("")}
+                  />
                 </div>
               )}
 
@@ -121,7 +125,7 @@ const Login = () => {
 
               <button
                 type="submit"
-                className="py-3 w-full bg-white text-black border border-border text-sm font-semibold rounded-3xl flex justify-center items-center gap-2"
+                className="py-3 w-full bg-white text-black border border-border text-sm font-semibold rounded-3xl flex justify-center items-center gap-2 cursor-pointer"
                 onClick={onGoogleSignIn}
                 disabled={isSigningIn}
               >

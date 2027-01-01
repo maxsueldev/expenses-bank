@@ -4,6 +4,8 @@ import PrivateLayout from "./layouts/PrivateLayout";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Home from "./pages/Home";
+import Extract from "./pages/Extract";
+import NewTransaction from "./pages/NewTransaction";
 
 function App() {
   return (
@@ -21,6 +23,8 @@ function App() {
           }
         >
           <Route index element={<Home />} />
+          <Route path="/extract" element={<Extract />} />
+          <Route path="/newTransaction" element={<NewTransaction />} />
         </Route>
       </Routes>
     </BrowserRouter>

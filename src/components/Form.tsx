@@ -11,7 +11,7 @@ interface IFormProps {
   password: string;
   setPassword: React.Dispatch<React.SetStateAction<string>>;
   isLogin: boolean;
-  isSigningIn: boolean;
+  isSigningIn?: boolean;
 }
 
 const Form = ({
@@ -87,12 +87,15 @@ const Form = ({
         <button
           type="submit"
           disabled={isSigningIn}
-          className="py-3 mt-5 w-full bg-purple text-white text-sm font-semibold rounded-3xl"
+          className="py-3 mt-5 w-full bg-purple text-white text-sm font-semibold rounded-3xl cursor-pointer"
         >
           {isSigningIn ? "Entrando..." : "Entrar"}
         </button>
       ) : (
-        <button type="submit" className="mt-4 w-full">
+        <button
+          type="submit"
+          className="py-3 mt-5 w-full bg-purple text-white text-sm font-semibold rounded-3xl cursor-pointer"
+        >
           Criar conta
         </button>
       )}
