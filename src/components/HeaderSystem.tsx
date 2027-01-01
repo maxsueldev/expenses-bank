@@ -85,7 +85,7 @@ const HeaderSystem = () => {
           </div>
           <div
             onClick={() => handleSignOut()}
-            className="py-1 px-4 hidden md:flex items-center gap-1 border border-border rounded-4xl font-semibold text-xs lg:text-sm"
+            className="py-1 px-4 hidden md:flex items-center gap-1 border border-border rounded-4xl font-semibold text-xs lg:text-sm cursor-pointer"
           >
             <MdOutlineLogout className="size-5" />
             <p>Sair</p>
